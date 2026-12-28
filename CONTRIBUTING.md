@@ -1,6 +1,6 @@
-# Contributing to Arcadia Theme
+# Contributing to Westmere Theme
 
-Thank you for your interest in contributing to the Arcadia Theme for Obsidian.
+Thank you for your interest in contributing to the Westmere Theme for Obsidian.
 
 ## Reporting Bugs
 
@@ -27,7 +27,7 @@ Thank you for your interest in contributing to the Arcadia Theme for Obsidian.
 ### Code Style
 
 - CSS comments use `/* === SECTION N: NAME === */` headers
-- Custom properties use `--ctp-` prefix for colors, `--arcadia-` for other variables
+- Custom properties use `--ctp-` prefix for colors, `--westmere-` for other variables
 - RGB triplet format for color variables: `--ctp-name: R, G, B;`
 - Use `!important` only when overriding Obsidian core styles; document why
 - No duplicate section numbers

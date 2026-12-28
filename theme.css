@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* ================================================================================
-   ARCADIA THEME FOR OBSIDIAN
+   WESTMERE THEME FOR OBSIDIAN
 
    A comprehensive Obsidian theme with 34 color schemes, polished media handling,
    OneNote-style features, and extensive customization through Style Settings.
@@ -167,26 +167,26 @@
 
     /* ====== Typography System ======
        Font stacks with system fallbacks for reliability */
-    --arcadia-font-ui: 'Inter', system-ui, -apple-system, sans-serif;
-    --arcadia-font-text: 'Vollkorn', serif;
-    --arcadia-font-code: 'JetBrains Mono', monospace;
+    --westmere-font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+    --westmere-font-text: 'Vollkorn', serif;
+    --westmere-font-code: 'JetBrains Mono', monospace;
 
     /* ====== Spacing System ======
        8px base grid for consistent vertical rhythm */
-    --arcadia-space-xxs: 0.25rem;  /* 4px - Tight spacing */
-    --arcadia-space-xs: 0.5rem;    /* 8px - Small gaps */
-    --arcadia-space-sm: 0.75rem;   /* 12px - Moderate spacing */
-    --arcadia-space-md: 1rem;      /* 16px - Standard spacing */
-    --arcadia-space-lg: 1.5rem;    /* 24px - Large gaps */
-    --arcadia-space-xl: 2rem;      /* 32px - Section spacing */
+    --westmere-space-xxs: 0.25rem;  /* 4px - Tight spacing */
+    --westmere-space-xs: 0.5rem;    /* 8px - Small gaps */
+    --westmere-space-sm: 0.75rem;   /* 12px - Moderate spacing */
+    --westmere-space-md: 1rem;      /* 16px - Standard spacing */
+    --westmere-space-lg: 1.5rem;    /* 24px - Large gaps */
+    --westmere-space-xl: 2rem;      /* 32px - Section spacing */
 
     /* ====== Transitions ======
        Standardized easing for consistent motion design */
-    --arcadia-transition-base: 150ms cubic-bezier(0.4, 0, 0.2, 1);
-    --arcadia-transition-hover-bg: background-color 0.3s cubic-bezier(0.44, 0.21, 0, 1);
-    --arcadia-transition-hover-color: color 0.3s cubic-bezier(0.44, 0.21, 0, 1);
-    --arcadia-transition-hover-color-fast: color 0.2s cubic-bezier(0.44, 0.21, 0, 1);
-    --arcadia-transition-hover-box-shadow: box-shadow 0.3s cubic-bezier(0.44, 0.21, 0, 1);
+    --westmere-transition-base: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --westmere-transition-hover-bg: background-color 0.3s cubic-bezier(0.44, 0.21, 0, 1);
+    --westmere-transition-hover-color: color 0.3s cubic-bezier(0.44, 0.21, 0, 1);
+    --westmere-transition-hover-color-fast: color 0.2s cubic-bezier(0.44, 0.21, 0, 1);
+    --westmere-transition-hover-box-shadow: box-shadow 0.3s cubic-bezier(0.44, 0.21, 0, 1);
     --transition-text-decoration-color: text-decoration-color 0.3s cubic-bezier(0.44, 0.21, 0, 1);
 
     /* ====== Animation System ======
@@ -200,7 +200,7 @@
    SECTION 2: BASE ELEMENT STYLES
    ================================================================================ */
 body {
-    font-family: var(--arcadia-font-ui);
+    font-family: var(--westmere-font-ui);
     line-height: 1.6;
     color: rgb(var(--ctp-text));
     background-color: rgb(var(--ctp-base));
@@ -210,12 +210,12 @@ body {
 .ctp-container {
     max-width: min(90vw, 1200px);
     margin: 0 auto;
-    padding: var(--arcadia-space-md);
+    padding: var(--westmere-space-md);
 }
 
 .ctp-section {
-    margin: var(--arcadia-space-lg) 0;
-    padding: var(--arcadia-space-md);
+    margin: var(--westmere-space-lg) 0;
+    padding: var(--westmere-space-md);
     background-color: rgb(var(--ctp-mantle));
     border-radius: 8px;
 }
@@ -254,10 +254,10 @@ body {
    ================================================================================ */
 
 /* @settings
-name: Arcadia Color Schemes
-id: arcadia-color-schemes
+name: Westmere Color Schemes
+id: westmere-color-schemes
 settings:
-  - id: arcadia-dark-scheme
+  - id: westmere-dark-scheme
     title: Dark Theme Flavor
     description: Select your preferred dark mode color scheme
     type: class-select
@@ -296,7 +296,7 @@ settings:
         value: ctp-registry
       - label: Rootwood (Earth & Forest)
         value: ctp-rootwood
-  - id: arcadia-light-scheme
+  - id: westmere-light-scheme
     title: Light Theme Flavor
     description: Select your preferred light mode color scheme
     type: class-select
@@ -342,8 +342,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Theme Settings
-id: arcadia-settings
+name: Westmere Theme Settings
+id: westmere-settings
 settings:
   - id: accent-color
     title: Accent Color
@@ -361,7 +361,7 @@ settings:
   - id: font-family
     title: Font Family
     type: variable-select
-    default: var(--arcadia-font-ui)
+    default: var(--westmere-font-ui)
     options:
       - label: System UI
         value: system-ui
@@ -379,8 +379,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Typography
-id: arcadia-typography
+name: Westmere Typography
+id: westmere-typography
 settings:
   - id: font-size-scale
     title: Font Size Scale
@@ -479,8 +479,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Editor
-id: arcadia-editor
+name: Westmere Editor
+id: westmere-editor
 settings:
   - id: active-line-highlight
     title: Active Line Highlighting
@@ -509,8 +509,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Links & Tags
-id: arcadia-links-tags
+name: Westmere Links & Tags
+id: westmere-links-tags
 settings:
   - id: link-style
     title: Link Style
@@ -557,8 +557,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Lists & Checkboxes
-id: arcadia-lists
+name: Westmere Lists & Checkboxes
+id: westmere-lists
 settings:
   - id: checkbox-style
     title: Checkbox Style
@@ -594,8 +594,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Tables
-id: arcadia-tables
+name: Westmere Tables
+id: westmere-tables
 settings:
   - id: table-style
     title: Table Style
@@ -619,8 +619,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Workspace
-id: arcadia-workspace
+name: Westmere Workspace
+id: westmere-workspace
 settings:
   - id: tab-style
     title: Tab Style
@@ -639,8 +639,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Accessibility
-id: arcadia-accessibility
+name: Westmere Accessibility
+id: westmere-accessibility
 settings:
   - id: high-contrast-mode
     title: High Contrast Mode
@@ -660,8 +660,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Advanced Features
-id: arcadia-advanced
+name: Westmere Advanced Features
+id: westmere-advanced
 settings:
   - id: rainbow-folders
     title: Rainbow Folders
@@ -746,8 +746,8 @@ settings:
 */
 
 /* @settings
-name: Arcadia Paper & Notes
-id: arcadia-paper
+name: Westmere Paper & Notes
+id: westmere-paper
 settings:
   - id: paper-styles-heading
     title: Paper Styles
@@ -837,9 +837,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 255, 255, 255;
-    --arcadia-nav-file-color: 218, 218, 218;
-    --arcadia-nav-active-color: 255, 215, 95;
+    --westmere-nav-folder-color: 255, 255, 255;
+    --westmere-nav-file-color: 218, 218, 218;
+    --westmere-nav-active-color: 255, 215, 95;
 
     /* Warm gold accent for default dark theme */
     --ctp-accent: 200, 170, 80;
@@ -847,7 +847,7 @@ settings:
 
 
 /* ====== Generic Nav Sidebar Color Rules ======
-   Colors are defined per-scheme via --arcadia-nav-* variables.
+   Colors are defined per-scheme via --westmere-nav-* variables.
    This replaces ~135 per-scheme hardcoded nav rules. */
 
 /* File title formatting */
@@ -858,23 +858,23 @@ settings:
 
 /* Folder colors */
 .nav-folder-title .nav-folder-title-content {
-    color: rgb(var(--arcadia-nav-folder-color)) !important;
+    color: rgb(var(--westmere-nav-folder-color)) !important;
 }
 
 /* File colors */
 .nav-file-title .nav-file-title-content {
-    color: rgb(var(--arcadia-nav-file-color)) !important;
+    color: rgb(var(--westmere-nav-file-color)) !important;
 }
 
 /* Active file highlight */
 .nav-file-title.is-active .nav-file-title-content {
-    color: rgb(var(--arcadia-nav-active-color)) !important;
+    color: rgb(var(--westmere-nav-active-color)) !important;
 }
 
 /* Folder hover and active highlight */
 .tree-item-self.is-clickable:hover .nav-folder-title .nav-folder-title-content,
 .nav-folder-title.is-active .nav-folder-title-content {
-    color: rgb(var(--arcadia-nav-active-color)) !important;
+    color: rgb(var(--westmere-nav-active-color)) !important;
 }
 
 /* NY Times folder weight override */
@@ -924,9 +924,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 200, 208, 220;
-    --arcadia-nav-file-color: 168, 180, 196;
-    --arcadia-nav-active-color: 230, 200, 120;
+    --westmere-nav-folder-color: 200, 208, 220;
+    --westmere-nav-file-color: 168, 180, 196;
+    --westmere-nav-active-color: 230, 200, 120;
 
     /* Steel blue accent for this theme */
     --ctp-accent: 110, 150, 200;
@@ -961,9 +961,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 202, 194, 123;
-    --arcadia-nav-file-color: 224, 208, 154;
-    --arcadia-nav-active-color: 255, 215, 95;
+    --westmere-nav-folder-color: 202, 194, 123;
+    --westmere-nav-file-color: 224, 208, 154;
+    --westmere-nav-active-color: 255, 215, 95;
 
     /* Earthy olive-gold accent */
     --ctp-accent: 160, 180, 80;
@@ -1000,9 +1000,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 178, 178, 178;
-    --arcadia-nav-file-color: 218, 218, 218;
-    --arcadia-nav-active-color: 255, 215, 95;
+    --westmere-nav-folder-color: 178, 178, 178;
+    --westmere-nav-file-color: 218, 218, 218;
+    --westmere-nav-active-color: 255, 215, 95;
 
     /* Cool steel blue accent */
     --ctp-accent: 110, 150, 190;
@@ -1039,9 +1039,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 224, 232, 245;
-    --arcadia-nav-file-color: 176, 196, 232;
-    --arcadia-nav-active-color: 255, 210, 100;
+    --westmere-nav-folder-color: 224, 232, 245;
+    --westmere-nav-file-color: 176, 196, 232;
+    --westmere-nav-active-color: 255, 210, 100;
 
     /* Gold accent for nautical feel */
     --ctp-accent: 255, 210, 100;
@@ -1078,9 +1078,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 245, 176, 136;
-    --arcadia-nav-file-color: 232, 208, 192;
-    --arcadia-nav-active-color: 255, 190, 80;
+    --westmere-nav-folder-color: 245, 176, 136;
+    --westmere-nav-file-color: 232, 208, 192;
+    --westmere-nav-active-color: 255, 190, 80;
 
     /* Warm ember-orange accent */
     --ctp-accent: 240, 160, 80;
@@ -1115,9 +1115,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 200, 184, 232;
-    --arcadia-nav-file-color: 216, 208, 232;
-    --arcadia-nav-active-color: 255, 210, 120;
+    --westmere-nav-folder-color: 200, 184, 232;
+    --westmere-nav-file-color: 216, 208, 232;
+    --westmere-nav-active-color: 255, 210, 120;
 
     /* Soft violet accent for twilight palette */
     --ctp-accent: 160, 140, 220;
@@ -1152,9 +1152,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 168, 216, 152;
-    --arcadia-nav-file-color: 208, 232, 200;
-    --arcadia-nav-active-color: 240, 210, 100;
+    --westmere-nav-folder-color: 168, 216, 152;
+    --westmere-nav-file-color: 208, 232, 200;
+    --westmere-nav-active-color: 240, 210, 100;
 
     /* Forest green accent */
     --ctp-accent: 100, 180, 120;
@@ -1191,9 +1191,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 248, 224, 229;
-    --arcadia-nav-file-color: 224, 200, 208;
-    --arcadia-nav-active-color: 255, 215, 130;
+    --westmere-nav-folder-color: 248, 224, 229;
+    --westmere-nav-file-color: 224, 200, 208;
+    --westmere-nav-active-color: 255, 215, 130;
 
     /* Champagne gold accent for elegance */
     --ctp-accent: 255, 215, 130;
@@ -1228,9 +1228,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 184, 200, 216;
-    --arcadia-nav-file-color: 200, 208, 224;
-    --arcadia-nav-active-color: 240, 200, 100;
+    --westmere-nav-folder-color: 184, 200, 216;
+    --westmere-nav-file-color: 200, 208, 224;
+    --westmere-nav-active-color: 240, 200, 100;
 
     /* Slate blue accent */
     --ctp-accent: 130, 160, 200;
@@ -1267,9 +1267,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 232, 192, 120;
-    --arcadia-nav-file-color: 240, 216, 176;
-    --arcadia-nav-active-color: 255, 200, 90;
+    --westmere-nav-folder-color: 232, 192, 120;
+    --westmere-nav-file-color: 240, 216, 176;
+    --westmere-nav-active-color: 255, 200, 90;
 
     /* Warm amber-gold accent */
     --ctp-accent: 220, 175, 70;
@@ -1304,9 +1304,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 216, 200, 168;
-    --arcadia-nav-file-color: 192, 176, 144;
-    --arcadia-nav-active-color: 220, 190, 100;
+    --westmere-nav-folder-color: 216, 200, 168;
+    --westmere-nav-file-color: 192, 176, 144;
+    --westmere-nav-active-color: 220, 190, 100;
 
     --ctp-accent: 210, 175, 120;
 }
@@ -1340,9 +1340,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 224, 200, 168;
-    --arcadia-nav-file-color: 200, 176, 144;
-    --arcadia-nav-active-color: 210, 180, 80;
+    --westmere-nav-folder-color: 224, 200, 168;
+    --westmere-nav-file-color: 200, 176, 144;
+    --westmere-nav-active-color: 210, 180, 80;
 
     --ctp-accent: 210, 180, 80;
 }
@@ -1376,9 +1376,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 212, 192, 160;
-    --arcadia-nav-file-color: 188, 168, 136;
-    --arcadia-nav-active-color: 225, 195, 105;
+    --westmere-nav-folder-color: 212, 192, 160;
+    --westmere-nav-file-color: 188, 168, 136;
+    --westmere-nav-active-color: 225, 195, 105;
 
     --ctp-accent: 215, 180, 130;
 }
@@ -1412,9 +1412,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 192, 200, 216;
-    --arcadia-nav-file-color: 160, 168, 192;
-    --arcadia-nav-active-color: 210, 185, 95;
+    --westmere-nav-folder-color: 192, 200, 216;
+    --westmere-nav-file-color: 160, 168, 192;
+    --westmere-nav-active-color: 210, 185, 95;
 
     --ctp-accent: 90, 130, 185;
 }
@@ -1448,9 +1448,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 200, 192, 160;
-    --arcadia-nav-file-color: 176, 168, 136;
-    --arcadia-nav-active-color: 195, 175, 85;
+    --westmere-nav-folder-color: 200, 192, 160;
+    --westmere-nav-file-color: 176, 168, 136;
+    --westmere-nav-active-color: 195, 175, 85;
 
     --ctp-accent: 100, 155, 90;
 }
@@ -1481,9 +1481,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 42, 46;
-    --arcadia-nav-file-color: 74, 74, 79;
-    --arcadia-nav-active-color: 65, 105, 180;
+    --westmere-nav-folder-color: 42, 42, 46;
+    --westmere-nav-file-color: 74, 74, 79;
+    --westmere-nav-active-color: 65, 105, 180;
 
     /* Classic blue accent for default light theme */
     --ctp-accent: 65, 105, 180;
@@ -1510,9 +1510,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 74, 42;
-    --arcadia-nav-file-color: 61, 90, 61;
-    --arcadia-nav-active-color: 50, 100, 50;
+    --westmere-nav-folder-color: 42, 74, 42;
+    --westmere-nav-file-color: 61, 90, 61;
+    --westmere-nav-active-color: 50, 100, 50;
 
     /* Sage green accent */
     --ctp-accent: 60, 120, 60;
@@ -1535,9 +1535,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 58, 74, 90;
-    --arcadia-nav-file-color: 85, 101, 117;
-    --arcadia-nav-active-color: 60, 100, 160;
+    --westmere-nav-folder-color: 58, 74, 90;
+    --westmere-nav-file-color: 85, 101, 117;
+    --westmere-nav-active-color: 60, 100, 160;
 
     /* Cool ivory blue accent */
     --ctp-accent: 60, 100, 160;
@@ -1560,9 +1560,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 74, 106;
-    --arcadia-nav-file-color: 74, 90, 122;
-    --arcadia-nav-active-color: 30, 80, 150;
+    --westmere-nav-folder-color: 42, 74, 106;
+    --westmere-nav-file-color: 74, 90, 122;
+    --westmere-nav-active-color: 30, 80, 150;
 
     /* Soft blue accent */
     --ctp-accent: 50, 100, 170;
@@ -1585,9 +1585,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 90, 64, 53;
-    --arcadia-nav-file-color: 106, 85, 80;
-    --arcadia-nav-active-color: 140, 80, 40;
+    --westmere-nav-folder-color: 90, 64, 53;
+    --westmere-nav-file-color: 106, 85, 80;
+    --westmere-nav-active-color: 140, 80, 40;
 
     /* Warm terracotta accent */
     --ctp-accent: 170, 95, 45;
@@ -1610,9 +1610,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 74, 58, 90;
-    --arcadia-nav-file-color: 90, 74, 106;
-    --arcadia-nav-active-color: 90, 60, 120;
+    --westmere-nav-folder-color: 74, 58, 90;
+    --westmere-nav-file-color: 90, 74, 106;
+    --westmere-nav-active-color: 90, 60, 120;
 
     /* Lavender purple accent */
     --ctp-accent: 100, 70, 150;
@@ -1635,9 +1635,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 74, 58;
-    --arcadia-nav-file-color: 74, 90, 80;
-    --arcadia-nav-active-color: 30, 100, 70;
+    --westmere-nav-folder-color: 42, 74, 58;
+    --westmere-nav-file-color: 74, 90, 80;
+    --westmere-nav-active-color: 30, 100, 70;
 
     /* Fresh mint green accent */
     --ctp-accent: 40, 130, 90;
@@ -1660,9 +1660,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 90, 53, 69;
-    --arcadia-nav-file-color: 106, 74, 88;
-    --arcadia-nav-active-color: 140, 40, 60;
+    --westmere-nav-folder-color: 90, 53, 69;
+    --westmere-nav-file-color: 106, 74, 88;
+    --westmere-nav-active-color: 140, 40, 60;
 
     /* Soft rose accent */
     --ctp-accent: 160, 60, 80;
@@ -1685,9 +1685,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 58, 64, 69;
-    --arcadia-nav-file-color: 85, 90, 96;
-    --arcadia-nav-active-color: 60, 90, 140;
+    --westmere-nav-folder-color: 58, 64, 69;
+    --westmere-nav-file-color: 85, 90, 96;
+    --westmere-nav-active-color: 60, 90, 140;
 
     /* Cool steel accent */
     --ctp-accent: 70, 100, 155;
@@ -1710,9 +1710,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 74, 66, 53;
-    --arcadia-nav-file-color: 90, 85, 72;
-    --arcadia-nav-active-color: 120, 90, 40;
+    --westmere-nav-folder-color: 74, 66, 53;
+    --westmere-nav-file-color: 90, 85, 72;
+    --westmere-nav-active-color: 120, 90, 40;
 
     /* Warm golden accent */
     --ctp-accent: 150, 115, 40;
@@ -1740,9 +1740,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 18, 18, 18;
-    --arcadia-nav-file-color: 51, 51, 51;
-    --arcadia-nav-active-color: 86, 123, 149;
+    --westmere-nav-folder-color: 18, 18, 18;
+    --westmere-nav-file-color: 51, 51, 51;
+    --westmere-nav-active-color: 86, 123, 149;
 
     /* NYT-style accent - muted blue for links */
     --ctp-accent: 86, 123, 149;
@@ -1794,9 +1794,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 32, 33, 34;
-    --arcadia-nav-file-color: 84, 89, 93;
-    --arcadia-nav-active-color: 51, 102, 204;
+    --westmere-nav-folder-color: 32, 33, 34;
+    --westmere-nav-file-color: 84, 89, 93;
+    --westmere-nav-active-color: 51, 102, 204;
 
     /* Wikipedia blue for links */
     --ctp-accent: 51, 102, 204;
@@ -1872,9 +1872,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 61, 68, 73;
-    --arcadia-nav-file-color: 90, 98, 104;
-    --arcadia-nav-active-color: 201, 162, 39;
+    --westmere-nav-folder-color: 61, 68, 73;
+    --westmere-nav-file-color: 90, 98, 104;
+    --westmere-nav-active-color: 201, 162, 39;
 
     /* Crownwell gold for links and accents */
     --ctp-accent: 201, 162, 39;      /* Antique gold #C9A227 */
@@ -2489,9 +2489,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 74, 58, 40;
-    --arcadia-nav-file-color: 106, 90, 69;
-    --arcadia-nav-active-color: 160, 120, 50;
+    --westmere-nav-folder-color: 74, 58, 40;
+    --westmere-nav-file-color: 106, 90, 69;
+    --westmere-nav-active-color: 160, 120, 50;
 
     --ctp-accent: 160, 120, 50;
 }
@@ -2515,9 +2515,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 74, 34, 40;
-    --arcadia-nav-file-color: 106, 66, 72;
-    --arcadia-nav-active-color: 140, 50, 40;
+    --westmere-nav-folder-color: 74, 34, 40;
+    --westmere-nav-file-color: 106, 66, 72;
+    --westmere-nav-active-color: 140, 50, 40;
 
     --ctp-accent: 140, 50, 40;
 }
@@ -2541,9 +2541,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 74, 56, 32;
-    --arcadia-nav-file-color: 106, 88, 56;
-    --arcadia-nav-active-color: 160, 125, 60;
+    --westmere-nav-folder-color: 74, 56, 32;
+    --westmere-nav-file-color: 106, 88, 56;
+    --westmere-nav-active-color: 160, 125, 60;
 
     --ctp-accent: 160, 125, 60;
 }
@@ -2567,9 +2567,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 53, 80;
-    --arcadia-nav-file-color: 74, 85, 112;
-    --arcadia-nav-active-color: 60, 90, 150;
+    --westmere-nav-folder-color: 42, 53, 80;
+    --westmere-nav-file-color: 74, 85, 112;
+    --westmere-nav-active-color: 60, 90, 150;
 
     --ctp-accent: 60, 90, 150;
 }
@@ -2593,9 +2593,9 @@ settings:
     --background-secondary: rgb(var(--ctp-crust));
     --background-secondary-alt: rgb(var(--ctp-mantle));
     /* Navigation sidebar colors */
-    --arcadia-nav-folder-color: 42, 53, 24;
-    --arcadia-nav-file-color: 74, 85, 53;
-    --arcadia-nav-active-color: 80, 120, 60;
+    --westmere-nav-folder-color: 42, 53, 24;
+    --westmere-nav-file-color: 74, 85, 53;
+    --westmere-nav-active-color: 80, 120, 60;
 
     --ctp-accent: 80, 120, 60;
 }
@@ -2623,7 +2623,7 @@ h1,
     font-weight: 400;
     letter-spacing: 0.05em;
     font-variant: small-caps;
-    font-family: var(--arcadia-font-text) !important;
+    font-family: var(--westmere-font-text) !important;
     margin: 1em 0;
     position: relative;
     color: inherit !important;
@@ -2672,7 +2672,7 @@ h2,
 
 /* ====== Paragraphs & Text ====== */
 .cm-line {
-    font-family: var(--arcadia-font-text);
+    font-family: var(--westmere-font-text);
     line-height: 1.7;
     margin: 0.75em 0;
 }
@@ -2703,7 +2703,7 @@ h2,
 .cm-blockquote {
     border-left: 3px solid rgba(var(--ctp-accent), 0.4);
     color: rgba(var(--ctp-text), 0.8);
-    padding-left: var(--arcadia-space-md);
+    padding-left: var(--westmere-space-md);
     margin: 1em 0;
 }
 
@@ -2713,7 +2713,7 @@ h2,
 
 /* ====== Lists ====== */
 .cm-list {
-    padding-left: var(--arcadia-space-lg);
+    padding-left: var(--westmere-space-lg);
     margin: 0.75em 0;
 }
 
@@ -2727,7 +2727,7 @@ h2,
     background: rgba(var(--ctp-mantle), 0.8);
     border: 1px solid rgba(var(--ctp-accent), 0.1);
     border-radius: 6px;
-    padding: var(--arcadia-space-md);
+    padding: var(--westmere-space-md);
     margin: 1.25em 0;
 }
 
@@ -2737,7 +2737,7 @@ h2,
     color: rgb(var(--ctp-accent));
     padding: 0.2em 0.4em;
     border-radius: 4px;
-    font-family: var(--arcadia-font-code);
+    font-family: var(--westmere-font-code);
 }
 
 
@@ -2746,7 +2746,7 @@ h2,
    ================================================================================ */
 
 .callout {
-    --callout-padding: var(--arcadia-space-md);
+    --callout-padding: var(--westmere-space-md);
     --callout-icon: lucide-pencil;
     border-left: 4px solid rgba(var(--ctp-accent), 0.6);
     background: rgba(var(--ctp-mantle), 0.6);
@@ -2759,7 +2759,7 @@ h2,
 .callout-title {
     font-weight: 600;
     color: rgb(var(--ctp-accent));
-    margin-bottom: var(--arcadia-space-xs);
+    margin-bottom: var(--westmere-space-xs);
 }
 
 /* Custom icons for callout types */
@@ -2842,7 +2842,7 @@ h2,
 }
 
 .cm-table-cell {
-    padding: var(--arcadia-space-xs) var(--arcadia-space-sm);
+    padding: var(--westmere-space-xs) var(--westmere-space-sm);
     border: 1px solid rgba(var(--ctp-accent), 0.1);
 }
 
@@ -2859,11 +2859,11 @@ h2,
     border: 1px solid rgba(var(--ctp-accent), 0.2);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     border-radius: 8px;
-    padding: var(--arcadia-space-md);
+    padding: var(--westmere-space-md);
 }
 
 .canvas-node-label {
-    font-family: var(--arcadia-font-ui);
+    font-family: var(--westmere-font-ui);
     color: rgb(var(--ctp-text));
 }
 
@@ -2878,10 +2878,10 @@ h2,
 
 .search-input-container {
     max-width: 600px;
-    margin: var(--arcadia-space-md) auto;
+    margin: var(--westmere-space-md) auto;
     border: 1px solid rgba(var(--ctp-accent), 0.2);
     border-radius: 8px;
-    transition: var(--arcadia-transition-base);
+    transition: var(--westmere-transition-base);
 }
 
 .search-input-container:focus-within {
@@ -2896,8 +2896,8 @@ h2,
 
 .search-result-file-match {
     border-left: 3px solid rgba(var(--ctp-accent), 0.3);
-    padding-left: var(--arcadia-space-sm);
-    margin: var(--arcadia-space-xs) 0;
+    padding-left: var(--westmere-space-sm);
+    margin: var(--westmere-space-xs) 0;
 }
 
 
@@ -2908,20 +2908,20 @@ h2,
 /* ====== Dataview plugin ====== */
 .dataview.table {
     border: 1px solid rgba(var(--ctp-accent), 0.1);
-    margin: var(--arcadia-space-md) 0;
+    margin: var(--westmere-space-md) 0;
 }
 
 /* ====== Tasks plugin ====== */
 .task-list-item-checkbox {
     border: 1px solid rgba(var(--ctp-accent), 0.3);
-    margin-right: var(--arcadia-space-xs);
+    margin-right: var(--westmere-space-xs);
 }
 
 /* ====== Kanban plugin ====== */
 .kanban__lane {
     background: rgba(var(--ctp-mantle), 0.5);
     border: 1px solid rgba(var(--ctp-accent), 0.1);
-    padding: var(--arcadia-space-md);
+    padding: var(--westmere-space-md);
 }
 
 
@@ -2989,16 +2989,16 @@ h2,
 
 .modal-setting-header {
     border-bottom: 1px solid rgba(var(--ctp-accent), 0.1);
-    padding-bottom: var(--arcadia-space-sm);
+    padding-bottom: var(--westmere-space-sm);
 }
 
 .setting-item {
-    padding: var(--arcadia-space-sm) 0;
+    padding: var(--westmere-space-sm) 0;
 }
 
 /* ====== Tabbed interfaces ====== */
 .vertical-tab-nav-item {
-    padding: var(--arcadia-space-xs) var(--arcadia-space-sm);
+    padding: var(--westmere-space-xs) var(--westmere-space-sm);
     margin: 2px 0;
     border-radius: 4px;
 }
@@ -3018,7 +3018,7 @@ h2,
 .mod-left-split .workspace-tab-header,
 .mod-right-split .workspace-tab-header {
     margin: 0 2px;
-    transition: var(--arcadia-transition-hover-bg), var(--arcadia-transition-hover-color);
+    transition: var(--westmere-transition-hover-bg), var(--westmere-transition-hover-color);
 }
 
 .clickable-icon:hover,
@@ -3046,7 +3046,7 @@ h2,
 .mod-right-split .workspace-tab-header.is-active {
     box-shadow: inset 0 0 4px rgb(var(--ctp-crust)), inset 0 0 6px rgb(var(--ctp-base));
     outline: 1px solid rgb(var(--ctp-surface1));
-    transition: var(--arcadia-transition-hover-bg), var(--arcadia-transition-hover-color);
+    transition: var(--westmere-transition-hover-bg), var(--westmere-transition-hover-color);
 }
 
 .clickable-icon.is-active svg,
@@ -3081,7 +3081,7 @@ h2,
     background-color: rgb(var(--ctp-red));
     box-shadow: 0 0 2px 1px rgb(var(--ctp-surface1));
     color: rgb(var(--ctp-base));
-    transition: var(--arcadia-transition-hover-bg), var(--arcadia-transition-hover-color);
+    transition: var(--westmere-transition-hover-bg), var(--westmere-transition-hover-color);
 }
 
 .workspace-tab-header-inner-close-button:hover {
@@ -3101,7 +3101,7 @@ h2,
 /* ====== Titlebar buttons (Windows & Linux) ====== */
 .mod-linux .titlebar-button,
 .mod-windows .titlebar-button {
-    transition: var(--arcadia-transition-hover-bg), var(--arcadia-transition-hover-color);
+    transition: var(--westmere-transition-hover-bg), var(--westmere-transition-hover-color);
 }
 
 .mod-linux .titlebar-button:hover,
@@ -3186,8 +3186,8 @@ h2,
 
 /* ====== Sidebar architecture ====== */
 .workspace-split.mod-root>.workspace-leaf:first-child {
-    --arcadia-nav-width: 280px;
-    width: var(--arcadia-nav-width);
+    --westmere-nav-width: 280px;
+    width: var(--westmere-nav-width);
     min-width: unset;
     border-right: 1px solid rgba(var(--ctp-accent), 0.1);
     overflow-x: hidden;
@@ -3195,8 +3195,8 @@ h2,
 
 /* ====== File tree structure ====== */
 .nav-folder-children {
-    padding-left: var(--arcadia-space-xs);
-    transition: var(--arcadia-transition-base);
+    padding-left: var(--westmere-space-xs);
+    transition: var(--westmere-transition-base);
 }
 
 /* ====== Folder styling ====== */
@@ -3231,7 +3231,7 @@ h2,
 /* ====== Collapse/expand controls ====== */
 .nav-folder-collapse-indicator {
     margin-left: auto;
-    padding-left: var(--arcadia-space-sm);
+    padding-left: var(--westmere-space-sm);
     display: none;  /* Hidden in favor of custom book icons */
 }
 
@@ -3863,7 +3863,7 @@ h2,
 
 @media (max-width: 768px) {
     .workspace-split.mod-root>.workspace-leaf:first-child {
-        --arcadia-nav-width: 240px;
+        --westmere-nav-width: 240px;
         z-index: 100;
         position: relative;
         box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
@@ -3872,11 +3872,11 @@ h2,
     .markdown-source-view,
     .markdown-preview-view {
         --line-width: 100%;
-        --content-padding: var(--arcadia-space-sm);
+        --content-padding: var(--westmere-space-sm);
     }
 
     .search-input-container {
-        margin: var(--arcadia-space-sm);
+        margin: var(--westmere-space-sm);
     }
 }
 
@@ -3952,19 +3952,19 @@ h2,
 
 /* Content Font Choices */
 .font-text-vollkorn {
-    --arcadia-font-text: 'Vollkorn', serif;
+    --westmere-font-text: 'Vollkorn', serif;
 }
 
 .font-text-georgia {
-    --arcadia-font-text: Georgia, 'Times New Roman', serif;
+    --westmere-font-text: Georgia, 'Times New Roman', serif;
 }
 
 .font-text-merriweather {
-    --arcadia-font-text: 'Merriweather', Georgia, serif;
+    --westmere-font-text: 'Merriweather', Georgia, serif;
 }
 
 .font-text-system {
-    --arcadia-font-text: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --westmere-font-text: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 /* Ensure font changes apply immediately */
@@ -3990,19 +3990,19 @@ h2,
 
 /* Code Font Choices */
 .font-code-jetbrains {
-    --arcadia-font-code: 'JetBrains Mono', monospace;
+    --westmere-font-code: 'JetBrains Mono', monospace;
 }
 
 .font-code-fira {
-    --arcadia-font-code: 'Fira Code', 'Courier New', monospace;
+    --westmere-font-code: 'Fira Code', 'Courier New', monospace;
 }
 
 .font-code-source {
-    --arcadia-font-code: 'Source Code Pro', 'Courier New', monospace;
+    --westmere-font-code: 'Source Code Pro', 'Courier New', monospace;
 }
 
 .font-code-mono {
-    --arcadia-font-code: Consolas, 'Courier New', monospace;
+    --westmere-font-code: Consolas, 'Courier New', monospace;
 }
 
 /* Ensure code font changes apply immediately */
@@ -4085,27 +4085,27 @@ h2,
 
 /* Additional Content Fonts */
 .font-text-crimson {
-    --arcadia-font-text: 'Crimson Pro', Georgia, serif;
+    --westmere-font-text: 'Crimson Pro', Georgia, serif;
 }
 
 .font-text-lora {
-    --arcadia-font-text: 'Lora', Georgia, serif;
+    --westmere-font-text: 'Lora', Georgia, serif;
 }
 
 .font-text-literata {
-    --arcadia-font-text: 'Literata', Georgia, serif;
+    --westmere-font-text: 'Literata', Georgia, serif;
 }
 
 .font-text-inter {
-    --arcadia-font-text: 'Inter', -apple-system, sans-serif;
+    --westmere-font-text: 'Inter', -apple-system, sans-serif;
 }
 
 .font-text-roboto {
-    --arcadia-font-text: 'Roboto', -apple-system, sans-serif;
+    --westmere-font-text: 'Roboto', -apple-system, sans-serif;
 }
 
 .font-text-opensans {
-    --arcadia-font-text: 'Open Sans', -apple-system, sans-serif;
+    --westmere-font-text: 'Open Sans', -apple-system, sans-serif;
 }
 
 /* Apply new content fonts */
@@ -4161,11 +4161,11 @@ h2,
 
 /* Additional Code Fonts */
 .font-code-cascadia {
-    --arcadia-font-code: 'Cascadia Code', Consolas, monospace;
+    --westmere-font-code: 'Cascadia Code', Consolas, monospace;
 }
 
 .font-code-ibmplex {
-    --arcadia-font-code: 'IBM Plex Mono', Consolas, monospace;
+    --westmere-font-code: 'IBM Plex Mono', Consolas, monospace;
 }
 
 /* Apply new code fonts */
@@ -4707,7 +4707,7 @@ li[data-task="I"] > p > input[type="checkbox"]:checked {
 }
 
 .dyslexia-friendly {
-    --arcadia-font-text: 'OpenDyslexic', 'Comic Sans MS', sans-serif;
+    --westmere-font-text: 'OpenDyslexic', 'Comic Sans MS', sans-serif;
 }
 
 
@@ -5188,7 +5188,7 @@ img[alt*="img-banner"] {
     right: 0;
     padding: 2px 8px;
     font-size: 0.7em;
-    font-family: var(--arcadia-font-ui);
+    font-family: var(--westmere-font-ui);
     text-transform: uppercase;
     letter-spacing: 0.05em;
     background: rgba(var(--ctp-accent), 0.2);
@@ -6030,7 +6030,7 @@ video::-webkit-media-controls-timeline {
 video::-webkit-media-controls-current-time-display,
 video::-webkit-media-controls-time-remaining-display {
     color: rgb(var(--ctp-text));
-    font-family: var(--arcadia-font-ui);
+    font-family: var(--westmere-font-ui);
     font-size: 12px;
 }
 
@@ -6107,7 +6107,7 @@ audio::-webkit-media-controls-play-button:hover {
 audio::-webkit-media-controls-current-time-display,
 audio::-webkit-media-controls-time-remaining-display {
     color: rgb(var(--ctp-text));
-    font-family: var(--arcadia-font-ui);
+    font-family: var(--westmere-font-ui);
     font-size: 11px;
     font-weight: 500;
 }
@@ -7043,5 +7043,5 @@ iframe[src*="vimeo"] {
 
 
 /* ================================================================================
-   END OF ARCADIA THEME
+   END OF WESTMERE THEME
    ================================================================================ */

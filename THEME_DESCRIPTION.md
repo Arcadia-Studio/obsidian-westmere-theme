@@ -1,4 +1,4 @@
-# Arcadia Theme - Obsidian Community Submission
+# Westmere Theme - Obsidian Community Submission
 
 ## Short Description (for theme browser)
 A comprehensive theme with 34 color schemes (16 dark + 18 light), OneNote-style features, 50+ file icons, 21 checkbox types, paper styles, and sticky notes. Fully customizable via Style Settings.
@@ -7,7 +7,7 @@ A comprehensive theme with 34 color schemes (16 dark + 18 light), OneNote-style 
 
 ```json
 {
-  "name": "Arcadia",
+  "name": "Westmere",
   "author": "Peter J. Carter",
   "repo": "PeterCarterSr/Obsidian-Theme",
   "screenshot": "screenshots/hero-dark.png",

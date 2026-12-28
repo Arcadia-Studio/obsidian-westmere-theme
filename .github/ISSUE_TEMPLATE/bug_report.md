@@ -24,7 +24,7 @@ If applicable, add screenshots.
 **Environment:**
 - Obsidian version: [e.g., 1.5.0]
 - OS: [e.g., Windows 11, macOS 14]
-- Arcadia version: [e.g., 2.1.0]
+- Westmere version: [e.g., 2.1.0]
 - Style Settings installed: [Yes/No]
 - Color scheme in use: [e.g., Granite Dark]
 

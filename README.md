@@ -1,12 +1,12 @@
-# Arcadia Theme for Obsidian
+# Westmere Theme for Obsidian
 
 A comprehensive, professional Obsidian theme with **34 color schemes** (16 dark + 18 light), OneNote-style features, and extensive customization through Style Settings.
 
-![Arcadia Theme Preview](screenshots/hero-dark.png)
+![Westmere Theme Preview](screenshots/hero-dark.png)
 
 ---
 
-> **Enjoying Arcadia?** [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat-square&logo=buy-me-a-coffee)](https://buymeacoffee.com/drcarterd)
+> **Enjoying Westmere?** [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat-square&logo=buy-me-a-coffee)](https://buymeacoffee.com/drcarterd)
 
 ---
 
@@ -43,11 +43,11 @@ A comprehensive, professional Obsidian theme with **34 color schemes** (16 dark 
 
 1. **Install the theme** (see [Installation](#installation) below)
 2. **Install the Style Settings plugin** (Settings > Community Plugins > Browse > "Style Settings")
-3. **Pick a color scheme**: Settings > Style Settings > Arcadia Theme > Dark/Light Theme Variant
-4. **Choose your fonts**: Settings > Style Settings > Arcadia Typography > Content Font
+3. **Pick a color scheme**: Settings > Style Settings > Westmere Theme > Dark/Light Theme Variant
+4. **Choose your fonts**: Settings > Style Settings > Westmere Typography > Content Font
 5. **Explore features**: Try alternate checkboxes, paper styles, sticky notes, and callouts
 
-Without Style Settings, Arcadia uses sensible defaults. With it, you unlock 55+ customization options.
+Without Style Settings, Westmere uses sensible defaults. With it, you unlock 55+ customization options.
 
 ---
 
@@ -57,16 +57,16 @@ Without Style Settings, Arcadia uses sensible defaults. With it, you unlock 55+ 
 
 1. Open Obsidian **Settings**
 2. Go to **Appearance** > **Themes**
-3. Click **Manage** and search for **"Arcadia"**
+3. Click **Manage** and search for **"Westmere"**
 4. Click **Install and use**
 
 ### Manual Installation
 
 1. Download `theme.css` and `manifest.json` from this repository
 2. In your vault, navigate to `.obsidian/themes/`
-3. Create a new folder called `Arcadia`
-4. Place both files inside the `Arcadia` folder
-5. In Obsidian: **Settings** > **Appearance** > **Themes** > Select **"Arcadia"**
+3. Create a new folder called `Westmere`
+4. Place both files inside the `Westmere` folder
+5. In Obsidian: **Settings** > **Appearance** > **Themes** > Select **"Westmere"**
 
 ---
 
@@ -129,7 +129,7 @@ Without Style Settings, Arcadia uses sensible defaults. With it, you unlock 55+ 
 ### How to Change Color Scheme
 
 1. Open **Settings** > **Style Settings**
-2. Expand **Arcadia Theme** > **Color Scheme**
+2. Expand **Westmere Theme** > **Color Scheme**
 3. Choose **Dark Theme Variant** or **Light Theme Variant**
 4. Select your preferred scheme from the dropdown
 
@@ -139,40 +139,40 @@ Without Style Settings, Arcadia uses sensible defaults. With it, you unlock 55+ 
 
 After installing the Style Settings plugin, you'll find these option categories:
 
-### Arcadia Theme (Main)
+### Westmere Theme (Main)
 - **Dark Theme Variant**: Choose from 16 dark color schemes
 - **Light Theme Variant**: Choose from 18 light color schemes
 
-### Arcadia Typography
+### Westmere Typography
 - **Content Font**: Vollkorn, Georgia, Merriweather, Crimson Pro, Lora, Literata, EB Garamond, Libre Caslon Text, Cormorant Garamond, Source Serif 4, Inter, Roboto, Open Sans, System Sans-Serif
 - **Code Font**: JetBrains Mono, Fira Code, Source Code Pro, IBM Plex Mono
 - **Enable OpenDyslexic**: Toggle dyslexia-friendly font
 
-### Arcadia Accent Colors
+### Westmere Accent Colors
 Choose from 15 accent colors: Blue, Purple, Pink, Red, Orange, Yellow, Green, Teal, Cyan, Indigo, Violet, Rose, Amber, Emerald, Sky
 
-### Arcadia Code Blocks
+### Westmere Code Blocks
 - **Syntax Theme**: Dracula, Nord, GitHub Dark, GitHub Light
 - **Show Line Numbers**: Toggle line numbers in code blocks
 - **Show Language Label**: Toggle language badge on code blocks
 
-### Arcadia File Icons
+### Westmere File Icons
 - **Enable File Icons**: Toggle custom file type icons
 - **Icon Color Mode**: Colorful or Monochrome
 
-### Arcadia Checkboxes
+### Westmere Checkboxes
 - **Enable Alternate Checkboxes**: Toggle custom checkbox styles
 
-### Arcadia Editor
+### Westmere Editor
 - **Line Width**: Narrow, Medium, Wide, Full
 - **Line Height**: Compact, Normal, Relaxed, Spacious
 
-### Arcadia UI
+### Westmere UI
 - **Tab Style**: Default, Rounded, Pill, Underline
 - **Enable Rainbow Folders**: Color-code top-level folders
 - **Enable Cards View**: Grid layout for file lists
 
-### Arcadia Paper and Notes
+### Westmere Paper and Notes
 - **Paper Styles**: Lined, Grid, Dot, Legal, Cornell, Graph, Music
 - **Page Tint**: White, Cream, Blue, Green, Pink, Yellow, Lavender
 - **Sticky Note Style**: Default, Pushpin, Folded Corner, Flat
@@ -200,7 +200,7 @@ Custom colored icons appear next to files in the file explorer, making it easy t
 | Fonts | `.ttf`, `.otf`, `.woff` |
 
 **To enable/disable:**
-**Settings** > **Style Settings** > **Arcadia File Icons** > **Enable File Icons**
+**Settings** > **Style Settings** > **Westmere File Icons** > **Enable File Icons**
 
 ---
 
@@ -236,7 +236,7 @@ Custom colored icons appear next to files in the file explorer, making it easy t
 | `- [I]` | Yellow lightbulb | Idea |
 
 **To enable/disable:**
-**Settings** > **Style Settings** > **Arcadia Checkboxes** > **Enable Alternate Checkboxes**
+**Settings** > **Style Settings** > **Westmere Checkboxes** > **Enable Alternate Checkboxes**
 
 ---
 
@@ -293,7 +293,7 @@ Transform your editor into realistic paper backgrounds.
 
 **Page tint colors:** White, Cream, Blue, Green, Pink, Yellow, Lavender (in both light and dark modes).
 
-**To enable:** Settings > Style Settings > Arcadia Paper and Notes
+**To enable:** Settings > Style Settings > Westmere Paper and Notes
 
 ---
 
@@ -323,7 +323,7 @@ Enhanced code block styling with syntax themes: Dracula, Nord, GitHub Dark, GitH
 
 Features: language label badge, optional line numbers, copy button styling, smooth scrolling.
 
-**To configure:** Settings > Style Settings > Arcadia Code Blocks
+**To configure:** Settings > Style Settings > Westmere Code Blocks
 
 ---
 
@@ -331,7 +331,7 @@ Features: language label badge, optional line numbers, copy button styling, smoo
 
 Display file lists as a grid of cards. Works with file explorer, search results, and Dataview TABLE queries.
 
-**To enable:** Settings > Style Settings > Arcadia UI > Enable Cards View
+**To enable:** Settings > Style Settings > Westmere UI > Enable Cards View
 
 ---
 
@@ -339,7 +339,7 @@ Display file lists as a grid of cards. Works with file explorer, search results,
 
 Automatically color-code top-level folders in the file explorer using a 10-color cycle. Subfolders inherit a muted version of their parent's color.
 
-**To enable:** Settings > Style Settings > Arcadia UI > Enable Rainbow Folders
+**To enable:** Settings > Style Settings > Westmere UI > Enable Rainbow Folders
 
 ---
 
@@ -375,7 +375,7 @@ Create visual progress indicators using HTML `<progress>` elements or Dataview q
 ## Accessibility
 
 - **WCAG AA compliant** contrast ratios across all 34 color schemes
-- **OpenDyslexic font** option for dyslexia (Settings > Style Settings > Arcadia Typography)
+- **OpenDyslexic font** option for dyslexia (Settings > Style Settings > Westmere Typography)
 - **Reduced motion** support (respects system preference)
 - **High contrast mode** available
 
@@ -402,13 +402,13 @@ Create visual progress indicators using HTML `<progress>` elements or Dataview q
 ## Troubleshooting
 
 ### Theme not loading
-- Verify both `theme.css` and `manifest.json` are in `.obsidian/themes/Arcadia/`
+- Verify both `theme.css` and `manifest.json` are in `.obsidian/themes/Westmere/`
 - Restart Obsidian after manual installation
 - Check that no other theme is overriding (Settings > Appearance > Themes)
 
 ### Style Settings options not appearing
 - Install and enable the Style Settings plugin
-- After enabling, check Settings > Style Settings > Arcadia Theme
+- After enabling, check Settings > Style Settings > Westmere Theme
 - If options are missing, try switching themes and switching back
 
 ### Fonts not loading
@@ -417,7 +417,7 @@ Create visual progress indicators using HTML `<progress>` elements or Dataview q
 - If a font fails, the fallback stack (Georgia, system serif, or system sans) provides acceptable rendering
 
 ### Checkboxes not rendering
-- Enable alternate checkboxes in Style Settings > Arcadia Checkboxes
+- Enable alternate checkboxes in Style Settings > Westmere Checkboxes
 - Use the exact syntax: `- [x]`, `- [!]`, etc.
 - Only works in reading mode and live preview (not source mode)
 
@@ -435,10 +435,10 @@ Create visual progress indicators using HTML `<progress>` elements or Dataview q
 ## FAQ
 
 **Can I use this theme commercially?**
-Yes. Arcadia is released under the MIT license. You can use, modify, and distribute it freely.
+Yes. Westmere is released under the MIT license. You can use, modify, and distribute it freely.
 
-**Does Arcadia work on mobile?**
-Arcadia is primarily designed for desktop Obsidian. Most features work on mobile, but paper styles and some visual effects may render differently on smaller screens.
+**Does Westmere work on mobile?**
+Westmere is primarily designed for desktop Obsidian. Most features work on mobile, but paper styles and some visual effects may render differently on smaller screens.
 
 **Do I need Style Settings?**
 No, but it is highly recommended. Without it, you get the Granite (dark) and Marble (light) defaults. With it, you unlock all 34 color schemes and 55+ customization options.
@@ -456,7 +456,7 @@ Open an issue on [GitHub](https://github.com/PeterCarterSr/Obsidian-Theme/issues
 
 ## Support This Theme
 
-If you find Arcadia useful for your work, consider supporting its development:
+If you find Westmere useful for your work, consider supporting its development:
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/drcarterd)
 
